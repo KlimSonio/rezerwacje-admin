@@ -1,0 +1,5 @@
+streamlit>=1.30.0
+sqlalchemy
+pg8000
+pandas
+streamlit-calendar
